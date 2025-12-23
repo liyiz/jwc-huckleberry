@@ -1,0 +1,122 @@
+:root {
+  --color-primary: hsl(160deg, 100%, 30%);
+  --color-secondary-lighter: hsl(45deg, 100%, 50%);
+  --color-secondary-darker: hsl(45deg, 100%, 40%);
+  --color-gray-black: hsl(0deg, 0%, 0%);
+  --color-gray-very_dark: hsl(0deg, 0%, 10%);
+  --color-gray-dark: hsl(0deg, 0%, 30%);
+  --color-gray-medium: hsl(0deg, 0%, 40%);
+  --color-gray-light: hsl(0deg, 0%, 60%);
+  --color-gray-white: hsl(0deg, 0%, 100%);
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+  --space-128: 128px;
+  --font-sml: 1rem;
+  --font-med: 1.25rem;
+  --font-lrg: 1.5rem;
+  --font-title: 2rem;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Lato", sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+p {
+  font-size: var(--font-med);
+  line-height: 1.5em;
+}
+
+strong {
+  color: var(--color-primary);
+}
+
+.max-width-wrapper {
+  width: 100%;
+  min-height: 100%;
+}
+
+header {
+  height: 50%;
+}
+
+header .max-width-wrapper {
+  width: 100%;
+  background-color: var(--color-gray-white);
+  border-bottom: 8px solid var(--color-gray-light);
+}
+
+.intro-chunk {
+  max-width: 640px;
+  min-width: 390px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 16px;
+  padding-top: 96px;
+}
+
+.intro-chunk .title {
+  font-size: 32px;
+  margin: 0;
+  margin-bottom: 48px;
+  /* padding-top: 96px; */
+}
+
+.intro-chunk p {
+  max-width: 415px;
+  margin-right: 32px;
+  margin-bottom: 16px;
+}
+
+main {
+  height: 50%;
+}
+
+main .max-width-wrapper {
+  width: 100%;
+  background-color: var(--color-gray-medium);
+  padding-top: 96px;
+}
+
+.card {
+  color: var(--color-gray-black);
+  background-color: var(--color-gray-white);
+  max-width: 640px;
+  min-width: 390px;
+  min-height: 300px;
+  padding: 0 16px;
+  padding-top: 16px;
+  border-bottom: 8px solid var(--color-gray-light);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.indented-heading {
+  margin: 0;
+  color: hsl(0deg, 0%, 0%);
+  background-color: var(--color-secondary-lighter);
+  border-bottom: 8px solid var(--color-secondary-darker);
+  font-size: 24px;
+  padding: 16px 24px;
+  margin-left: -24px;
+  margin-bottom: 16px;
+  max-width: 398px;
+  min-width: 374px;
+}
+
+.card p {
+  max-width: 800px;
+  min-width: 342px;
+}

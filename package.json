@@ -1,0 +1,16 @@
+{
+  "name": "huckleberry",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Joshua Comeau",
+  "scripts": {
+    "dev": "five-server --port=9000 --host=localhost .",
+    "start": "npm run dev"
+  },
+  "engines": {
+    "npm": ">5"
+  },
+  "dependencies": {
+    "five-server": "^0.4.5"
+  }
+}
